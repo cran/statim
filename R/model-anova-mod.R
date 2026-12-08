@@ -11,12 +11,15 @@ anova_lazy = S7::new_class("anova_lazy", parent = multi_lazy)
 #' - One or more `model_lazy` objects from `prepare_model()`.
 #' - One or more `cld_exec` objects from `conclude()`.
 #'
-#' @param object A `multi_lazy`, `anova_lazy`, `model_lazy`, or `cld_exec`
-#'   object.
-#' @param ... Additional `model_lazy` or `cld_exec` objects.
-#' @param test A string. One of `"F"` (default), `"LRT"`, or `"Chisq"`.
+#' @section Usage:
+#' ```r
+#' anova(object, ..., test = "F")
+#' ```
 #'
-#' @usage anova(object, ..., test = "F")
+#' @section Arguments:
+#' - `object`: A `multi_lazy`, `anova_lazy`, `model_lazy`, or `cld_exec` object.
+#' - `...`: Additional `model_lazy` or `cld_exec` objects.
+#' - `test`: A string. One of `"F"` (default), `"LRT"`, or `"Chisq"`.
 #'
 #' @return A `cld_anova` object, invisibly.
 #'
@@ -48,8 +51,8 @@ anova_lazy = S7::new_class("anova_lazy", parent = multi_lazy)
 #' anova(mod1, mod2)
 #' anova(mod1, mod2, test = "LRT")
 #'
+#' @usage NULL
 #' @name anova-mod
-#' @export
 anova = S7::new_external_generic("stats", "anova", "object")
 
 S7::method(anova, multi_lazy) = function(object, ..., test = "F") {

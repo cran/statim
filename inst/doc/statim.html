@@ -599,7 +599,7 @@ is a single added line:</p>
 <span id="cb9-54"><a href="#cb9-54" tabindex="-1"></a><span class="co">#&gt; ───────────────────────────────</span></span>
 <span id="cb9-55"><a href="#cb9-55" tabindex="-1"></a><span class="co">#&gt;   Statistic  p-value  n_perms  </span></span>
 <span id="cb9-56"><a href="#cb9-56" tabindex="-1"></a><span class="co">#&gt; ───────────────────────────────</span></span>
-<span id="cb9-57"><a href="#cb9-57" tabindex="-1"></a><span class="co">#&gt;    -1.580     0.087     999    </span></span>
+<span id="cb9-57"><a href="#cb9-57" tabindex="-1"></a><span class="co">#&gt;    -1.580     0.084     999    </span></span>
 <span id="cb9-58"><a href="#cb9-58" tabindex="-1"></a><span class="co">#&gt; ───────────────────────────────</span></span></code></pre></div>
 <p>This is the grammar argument in concrete form. The inferential intent
 does not change; only the machinery does.</p>
@@ -727,7 +727,10 @@ inference. For instance, when <code>rel()</code> is used, you basically
 tell <code>{statim}</code> to analyze the relationship between
 <code>x</code> and <code>y</code>, then tell <code>{statim}</code> what
 type of estimation you want to perform, and then retrieve the result you
-want to achieve.</p></li>
+want to achieve. One package that is so similar to <code>{statim}</code>
+is the <code>{infer}</code> package. The convention of the syntax are
+similar, but the logic and intent are different to each other, so they
+are an apple to orange comparison.</p></li>
 <li><p>Built-in implementations are made from the common tasks R users
 do every time they use R. For example, you want to perform t-test with
 several grouping variables, and with <code>... |&gt; via(&quot;multi&quot;)</code>

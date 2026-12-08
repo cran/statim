@@ -3,10 +3,6 @@
 \name{class_corr_two}
 \alias{class_corr_two}
 \title{Structured result container for two-sample t-tests}
-\value{
-An S7 object of class \code{corr_two}, with the properties listed in
-Details. Not constructed manually; returned by \link{COR_TEST} pipelines.
-}
 \description{
 An S7 class produced by \link{COR_TEST} using \code{\link[=rel]{rel()}} and \verb{<formula>} as the variable mapper \verb{<var_id>}.
 Not constructed manually, use the "grammar interface" instead.

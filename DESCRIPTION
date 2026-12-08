@@ -1,7 +1,7 @@
 Package: statim
 Type: Package
 Title: A Declarative Interface for Statistical Inference
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person("Joshua", "Marie", 
            email = "joshua.marie.k@gmail.com", 
@@ -19,8 +19,8 @@ Description: A declarative interface for statistical inference built on the S7 o
     registering custom estimation methods.
 License: MIT + file LICENSE
 Encoding: UTF-8
-Imports: rlang (>= 1.2.0), cli, vctrs (>= 0.7.0), tibble, S7,
-        tidyselect, stats, utils, tabstats (>= 0.2.0), pillar
+Imports: rlang (>= 1.2.0), cli, vctrs (>= 0.7.0), tibble, S7 (>=
+        0.2.2), tidyselect, stats, utils, tabstats (>= 0.2.0), pillar
 Suggests: testthat (>= 3.0.0), magrittr, box, rmarkdown, broom, pander,
         Rfast2, purrr, tidyr, dplyr, forcats, ggplot2, patchwork,
         sysfonts, showtext, ggdist, ggtext, boot, knitr, fansi, lintr,
@@ -47,7 +47,7 @@ Collate: 'statim-package.R' 'ops.R' 'utils.R' 'add-option.R'
         'model-anova-mod.R' 'model-linear-reg-defs.R'
         'model-linear-reg.R' 'model-glm-defs.R' 'model-glm.R'
         'display-meta.R' 'tidy-auto.R' 'predict-auto.R' 'gauge-auto.R'
-        'global_variables.R'
+        'global_variables.R' 'zzzz-S7.R'
 Config/testthat/edition: 3
 Depends: R (>= 4.1.0)
 URL: https://s7-stats.github.io/statim/,
@@ -56,9 +56,9 @@ BugReports: https://github.com/s7-stats/statim/issues
 RoxygenNote: 7.3.3
 VignetteBuilder: knitr
 NeedsCompilation: no
-Packaged: 2026-07-30 23:19:01 UTC; DESKTOP
+Packaged: 2026-12-08 11:30:18 UTC; woops
 Author: Joshua Marie [aut, cre],
   Antoine Soetewey [aut] (ORCID: <https://orcid.org/0000-0001-8159-0804>)
 Maintainer: Joshua Marie <joshua.marie.k@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-08-07 19:50:02 UTC
+Date/Publication: 2026-12-08 11:50:02 UTC

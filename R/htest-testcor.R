@@ -97,9 +97,6 @@ COR_TEST = HTEST_FN(
 #' Both [rel()] and `<formula>`'s default (`base`) return a `class_corr_two`, so different
 #' models shares both [auto_tidy()] and [print()] for free.
 #'
-#' @returns An S7 object of class `corr_two`, with the properties listed in
-#' Details. Not constructed manually; returned by [COR_TEST] pipelines.
-#'
 #' @seealso [COR_TEST], [auto_tidy()], [class_stat_infer]
 #'
 #' @export

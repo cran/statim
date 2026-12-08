@@ -7,7 +7,7 @@
 #' Dispatches on `object` only, consistent with how `stats::predict` itself
 #' works as a single-dispatch S3 generic. `new_data`'s shape is validated
 #' at the top of the method body rather than through a second S7 dispatch
-#' argument — an S7 method can't reliably distinguish "argument omitted
+#' argument: an S7 method can't reliably distinguish "argument omitted
 #' entirely" from "argument explicitly NULL" when layered on top of a
 #' legacy S3 generic, so validating inside the body is both simpler and
 #' actually correct.
@@ -21,15 +21,19 @@
 #' Used when a variant's `fn` intentionally returns a non-`class_stat_infer`
 #' object.
 #'
-#' @param object A `cld_exec` object produced by `conclude()`.
-#' @param new_data A data frame (or subclass, e.g. `tibble`, `data.table`).
+#' @section Usage:
+#' ```r
+#' predict(object, new_data = NULL, ..., check_type = TRUE)
+#' ```
+#'
+#' @section Arguments:
+#' - `object`: A `cld_exec` object produced by `conclude()`.
+#' - `new_data`: A data frame (or subclass, e.g. `tibble`, `data.table`).
 #'   `NULL` (the default) uses the training data.
-#' @param ... Passed to the dispatched method.
-#' @param check_type Check whether the returned output is a data frame. If `TRUE`,
+#' - `...`: Passed to the dispatched method.
+#' - `check_type`: Check whether the returned output is a data frame. If `TRUE`,
 #'   `predict()` is enforcing the dispatched returned output to be a data frame. Default
 #'   is `TRUE`.
-#'
-#' @usage predict(object, new_data = NULL, ..., check_type = TRUE)
 #'
 #' @return A data frame (specifically a `tibble`) with `.pred`, `truth`
 #'   when a response is available, and `.pred_lower`/`.pred_upper` when
@@ -38,7 +42,7 @@
 #'
 #' @seealso [conclude()], [auto_predict()], [making_predict()]
 #'
-#' @export
+#' @usage NULL
 predict = S7::new_external_generic("stats", "predict", "object")
 
 S7::method(predict, cld_exec) = function(
